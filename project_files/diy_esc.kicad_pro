@@ -551,7 +551,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "Gerber",
+      "plot": "../manufacturing/v0.01p/gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",

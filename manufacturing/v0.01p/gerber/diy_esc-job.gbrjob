@@ -3,9 +3,9 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "9.0.2-9.0.2-0~ubuntu22.04.1"
+      "Version": "10.0.7"
     },
-    "CreationDate": "2025-09-11T08:39:55+05:30"
+    "CreationDate": "2026-10-19T13:33:03-04:00"
   },
   "GeneralSpecs": {
     "ProjectId": {
@@ -14,8 +14,8 @@
       "Revision": "rev?"
     },
     "Size": {
-      "X": 80.05,
-      "Y": 60.05
+      "X": 79.1,
+      "Y": 93.1
     },
     "LayerNumber": 2,
     "BoardThickness": 1.6,
